@@ -1,0 +1,10 @@
+export default function Loading({ label = 'Loading' }) {
+  return (
+    <div className="grid min-h-60 place-items-center">
+      <div className="flex items-center gap-3 text-slate-600 dark:text-slate-300">
+        <span className="h-3 w-3 animate-ping rounded-full bg-brand" />
+        <span>{label}</span>
+      </div>
+    </div>
+  );
+}
